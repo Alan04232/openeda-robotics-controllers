@@ -1,0 +1,538 @@
+{
+  "kicadProjectRules": "192dba344f48dd468c0e5f0eef02c4f3a39f5b4d",
+  "schemaVersion": 1,
+  "autoPlacementSignature": "[[\"A1\",\"ProtoFlow_Auto:PinHeader_1x13\",\"75.500000\",\"79.000000\",\"90.000000\",true],[\"A3\",\"ProtoFlow_Auto:PinHeader_1x7\",\"87.000000\",\"74.500000\",\"180.000000\",true],[\"A4\",\"ProtoFlow_Auto:PinHeader_1x7\",\"74.500000\",\"98.300000\",\"180.000000\",true],[\"C1\",\"ProtoFlow_Auto:PinHeader_1x2\",\"93.000000\",\"98.500000\",\"180.000000\",true],[\"C10\",\"Capacitor_SMD:C_0603_1608Metric\",\"44.500000\",\"37.500000\",\"270.000000\",true],[\"C11\",\"Capacitor_SMD:C_0603_1608Metric\",\"48.000000\",\"33.000000\",\"90.000000\",true],[\"C12\",\"Capacitor_SMD:C_0603_1608Metric\",\"47.000000\",\"37.000000\",\"270.000000\",true],[\"C13\",\"Capacitor_SMD:C_0603_1608Metric\",\"107.500000\",\"58.000000\",\"270.000000\",true],[\"C14\",\"Capacitor_SMD:C_0603_1608Metric\",\"50.500000\",\"33.000000\",\"90.000000\",true],[\"C15\",\"Capacitor_SMD:C_0603_1608Metric\",\"86.000000\",\"64.500000\",\"0.000000\",true],[\"C16\",\"ProtoFlow_Auto:PinHeader_1x2\",\"101.000000\",\"98.500000\",\"0.000000\",true],[\"C2\",\"Capacitor_SMD:C_0603_1608Metric\",\"107.500000\",\"53.620039\",\"0.000000\",true],[\"C3\",\"ProtoFlow_Auto:PinHeader_1x2\",\"115.500000\",\"86.000000\",\"270.000000\",true],[\"C4\",\"Capacitor_SMD:C_0603_1608Metric\",\"92.624687\",\"60.500000\",\"90.000000\",true],[\"C5\",\"ProtoFlow_Auto:PinHeader_1x2\",\"105.961875\",\"92.500000\",\"180.000000\",true],[\"C6\",\"ProtoFlow_Auto:PinHeader_1x2\",\"115.500000\",\"53.000000\",\"270.000000\",true],[\"C7\",\"Capacitor_SMD:C_0603_1608Metric\",\"95.000000\",\"51.000000\",\"90.000000\",true],[\"C8\",\"ProtoFlow_Auto:PinHeader_1x2\",\"98.601514\",\"65.859529\",\"90.000000\",true],[\"C9\",\"Capacitor_SMD:C_0603_1608Metric\",\"44.500000\",\"32.500000\",\"0.000000\",true],[\"D1\",\"ProtoFlow_Auto:PinHeader_1x2\",\"115.500000\",\"81.000000\",\"90.000000\",true],[\"D2\",\"ProtoFlow_Auto:PinHeader_1x2\",\"115.500000\",\"58.000000\",\"270.000000\",true],[\"D3\",\"ProtoFlow_Parts:SOD-882_L1.0-W0.6-RD\",\"51.500000\",\"57.500000\",\"90.000000\",true],[\"D4\",\"ProtoFlow_Parts:SOD-882_L1.0-W0.6-RD\",\"49.500000\",\"59.000000\",\"180.000000\",true],[\"F1\",\"ProtoFlow_Auto:PinHeader_1x2\",\"112.585583\",\"32.998750\",\"90.000000\",true],[\"F2\",\"ProtoFlow_Auto:PinHeader_1x2\",\"115.700000\",\"32.000000\",\"270.000000\",true],[\"F3\",\"ProtoFlow_Auto:PinHeader_1x2\",\"109.471166\",\"32.980000\",\"270.000000\",true],[\"F4\",\"ProtoFlow_Auto:PinHeader_1x2\",\"105.540905\",\"32.212753\",\"180.000000\",true],[\"F5\",\"ProtoFlow_Auto:PinHeader_1x2\",\"100.975000\",\"73.000000\",\"270.000000\",true],[\"J1\",\"ProtoFlow_Parts:CONN-TH_2P-P5.00_WJ500V-5.08-2P\",\"58.500000\",\"28.000000\",\"0.000000\",true],[\"J2\",\"ProtoFlow_Parts:CONN-TH_2P-P5.00_WJ500V-5.08-2P\",\"91.000000\",\"30.000000\",\"0.000000\",true],[\"J3\",\"ProtoFlow_Parts:CONN-TH_2P-P5.00_WJ500V-5.08-2P\",\"106.500000\",\"25.700000\",\"0.000000\",true],[\"J4\",\"ProtoFlow_Parts:HDR-TH_2P-P2.54-V-M\",\"111.500000\",\"98.500000\",\"180.000000\",true],[\"J5\",\"ProtoFlow_Parts:USB-C_SMD-TYPE-C-31-M-12_1\",\"33.000000\",\"65.830000\",\"90.000000\",true],[\"J6\",\"ProtoFlow_Parts:CONN-TH_2P-P5.00_WJ500V-5.08-2P\",\"73.500000\",\"31.000000\",\"180.000000\",true],[\"L1\",\"ProtoFlow_Parts:IND-SMD_L12.3-W12.3\",\"109.900000\",\"71.715615\",\"0.000000\",true],[\"L2\",\"ProtoFlow_Parts:IND-SMD_L12.3-W12.3\",\"103.000000\",\"45.001792\",\"270.000000\",true],[\"M1\",\"ProtoFlow_Auto:PinHeader_1x2\",\"86.500000\",\"89.500000\",\"0.000000\",true],[\"M2\",\"ProtoFlow_Auto:PinHeader_1x2\",\"68.500000\",\"94.500000\",\"0.000000\",true],[\"R1\",\"Resistor_SMD:R_0603_1608Metric\",\"68.000000\",\"66.500000\",\"90.000000\",true],[\"R10\",\"Resistor_SMD:R_0603_1608Metric\",\"81.500000\",\"35.500000\",\"0.000000\",true],[\"R2\",\"Resistor_SMD:R_0603_1608Metric\",\"33.500000\",\"58.500000\",\"270.000000\",true],[\"R3\",\"Resistor_SMD:R_0603_1608Metric\",\"38.000000\",\"68.000000\",\"270.000000\",true],[\"R4\",\"Resistor_SMD:R_0603_1608Metric\",\"36.000000\",\"58.000000\",\"90.000000\",true],[\"R5\",\"Resistor_SMD:R_0603_1608Metric\",\"63.000000\",\"63.500000\",\"0.000000\",true],[\"R6\",\"Resistor_SMD:R_0603_1608Metric\",\"64.000000\",\"60.000000\",\"270.000000\",true],[\"R7\",\"Resistor_SMD:R_0603_1608Metric\",\"91.000000\",\"57.000000\",\"180.000000\",true],[\"R8\",\"Resistor_SMD:R_0603_1608Metric\",\"87.460078\",\"51.000000\",\"270.000000\",true],[\"R9\",\"Resistor_SMD:R_0603_1608Metric\",\"85.000000\",\"51.000000\",\"270.000000\",true],[\"SW1\",\"ProtoFlow_Auto:PinHeader_1x3\",\"92.000000\",\"21.700000\",\"180.000000\",true],[\"SW2\",\"ProtoFlow_Parts:SW-TH_3P-L8.8-W3.9-P2.50_SS12D00G3\",\"86.256094\",\"58.162466\",\"270.000000\",true],[\"SW3\",\"ProtoFlow_Parts:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5\",\"53.000000\",\"49.500000\",\"90.000000\",true],[\"SW4\",\"ProtoFlow_Parts:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5\",\"88.000000\",\"42.500000\",\"0.000000\",true],[\"U1\",\"ProtoFlow_Parts:TO-220-5_L10.2-W4.2-P1.70-L\",\"108.000000\",\"83.899492\",\"270.000000\",true],[\"U2\",\"ProtoFlow_Parts:TO-220-5L_L10.2-W4.5-P1.71-L\",\"103.042656\",\"57.928887\",\"270.000000\",true],[\"U3\",\"ProtoFlow_Parts:WQFN-28_L5.0-W5.0-P0.50-BL-EP3.2\",\"52.000000\",\"39.000000\",\"180.000000\",true],[\"U4\",\"ProtoFlow_Parts:WIFI-SMD_ESP32-WROOM-32E\",\"73.262500\",\"47.511166\",\"0.000000\",true]]",
+  "setupState": {
+    "layerPreset": "twoLayer",
+    "layers": [
+      {
+        "name": "F.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "B.Cu",
+        "visible": true,
+        "routingEnabled": true
+      },
+      {
+        "name": "B.Adhes",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Adhes",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Paste",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Paste",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.SilkS",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.SilkS",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Mask",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Mask",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "Dwgs.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Cmts.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco1.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco2.User",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Edge.Cuts",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "Margin",
+        "visible": false,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.CrtYd",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.CrtYd",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Fab",
+        "visible": true,
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Fab",
+        "visible": true,
+        "routingEnabled": false
+      }
+    ],
+    "traceWidthPresets": [
+      {
+        "label": "0.10 mm",
+        "widthMm": 0.1
+      },
+      {
+        "label": "0.127 mm",
+        "widthMm": 0.127
+      },
+      {
+        "label": "0.15 mm",
+        "widthMm": 0.15
+      },
+      {
+        "label": "0.20 mm",
+        "widthMm": 0.2
+      },
+      {
+        "label": "0.25 mm",
+        "widthMm": 0.25
+      },
+      {
+        "label": "0.30 mm",
+        "widthMm": 0.3
+      },
+      {
+        "label": "0.40 mm",
+        "widthMm": 0.4
+      },
+      {
+        "label": "0.50 mm",
+        "widthMm": 0.5
+      },
+      {
+        "label": "0.80 mm",
+        "widthMm": 0.8
+      },
+      {
+        "label": "1.00 mm",
+        "widthMm": 1.0
+      }
+    ],
+    "viaPresets": [
+      {
+        "label": "0.45 / 0.20",
+        "diameterMm": 0.45,
+        "drillMm": 0.2
+      },
+      {
+        "label": "0.60 / 0.30",
+        "diameterMm": 0.6,
+        "drillMm": 0.3
+      },
+      {
+        "label": "0.80 / 0.40",
+        "diameterMm": 0.8,
+        "drillMm": 0.4
+      },
+      {
+        "label": "1.00 / 0.50",
+        "diameterMm": 1.0,
+        "drillMm": 0.5
+      }
+    ],
+    "activeLayerName": "F.Cu",
+    "activeTraceWidthMm": 0.25,
+    "activeViaPreset": {
+      "label": "0.60 / 0.30",
+      "diameterMm": 0.6,
+      "drillMm": 0.3
+    },
+    "defaultTextFontFace": "KiCad Font",
+    "snapToGrid": true,
+    "showGrid": true,
+    "gridSizeMm": 0.25,
+    "clearanceMm": 0.2,
+    "boardEdgeClearanceMm": 0.5
+  },
+  "stackup": {
+    "boardThicknessMm": 1.6,
+    "layers": [
+      {
+        "name": "F.Cu",
+        "type": "signal",
+        "thicknessMm": 0.035,
+        "role": "signal",
+        "routingEnabled": true
+      },
+      {
+        "name": "B.Cu",
+        "type": "signal",
+        "thicknessMm": 0.035,
+        "role": "groundPlane",
+        "routingEnabled": true
+      },
+      {
+        "name": "B.Adhes",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Adhes",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Paste",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Paste",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.SilkS",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.SilkS",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Mask",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Mask",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Dwgs.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Cmts.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco1.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Eco2.User",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Edge.Cuts",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "Margin",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.CrtYd",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.CrtYd",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "B.Fab",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      },
+      {
+        "name": "F.Fab",
+        "type": "user",
+        "thicknessMm": 0.1,
+        "role": "mechanical",
+        "routingEnabled": false
+      }
+    ]
+  },
+  "boardConstraints": {
+    "minTraceWidthMm": 0.2,
+    "minClearanceMm": 0.2,
+    "minViaDiameterMm": 0.5,
+    "minViaDrillMm": 0.3,
+    "minAnnularMm": 0.1,
+    "minHoleMm": 0.3,
+    "holeToHoleMm": 0.25,
+    "holeClearanceMm": 0.25,
+    "routingGroups": [],
+    "differentialPairs": [
+      {
+        "positiveNetName": "USB_DP",
+        "negativeNetName": "USB_DN",
+        "targetSpacingMm": 0.2
+      }
+    ]
+  },
+  "placementIntent": {
+    "source": "ai",
+    "clusters": [
+      {
+        "id": "ai_group_0",
+        "kind": "userDefined",
+        "anchorFootprintId": "U1",
+        "memberFootprintIds": [
+          "L1",
+          "D1",
+          "C5",
+          "C3"
+        ],
+        "maxDistanceMm": 15.0,
+        "strength": "critical",
+        "reason": "AI keep-together group around U1."
+      },
+      {
+        "id": "ai_group_1",
+        "kind": "userDefined",
+        "anchorFootprintId": "U2",
+        "memberFootprintIds": [
+          "L2",
+          "D2",
+          "C8",
+          "C6"
+        ],
+        "maxDistanceMm": 15.0,
+        "strength": "critical",
+        "reason": "AI keep-together group around U2."
+      },
+      {
+        "id": "ai_group_2",
+        "kind": "userDefined",
+        "anchorFootprintId": "U4",
+        "memberFootprintIds": [
+          "SW3",
+          "SW4",
+          "U3"
+        ],
+        "maxDistanceMm": 20.0,
+        "strength": "critical",
+        "reason": "AI keep-together group around U4."
+      }
+    ],
+    "edgeAffinities": [
+      {
+        "footprintId": "J1",
+        "edge": "top",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "alongEdgeNorm": 0.22,
+        "reason": "AI placement hint: J1 on the top edge. Biased toward the topLeft end of the edge."
+      },
+      {
+        "footprintId": "J2",
+        "edge": "top",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "reason": "AI placement hint: J2 on the top edge."
+      },
+      {
+        "footprintId": "J3",
+        "edge": "top",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "alongEdgeNorm": 0.78,
+        "reason": "AI placement hint: J3 on the top edge. Biased toward the topRight end of the edge."
+      },
+      {
+        "footprintId": "J5",
+        "edge": "left",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "reason": "AI placement hint: J5 on the left edge."
+      },
+      {
+        "footprintId": "A1",
+        "edge": "bottom",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "alongEdgeNorm": 0.22,
+        "preferredRotationDeg": 90.0,
+        "reason": "AI placement hint: A1 on the bottom edge. Biased toward the bottomLeft end of the edge."
+      },
+      {
+        "footprintId": "M1",
+        "edge": "bottom",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "reason": "AI placement hint: M1 on the bottom edge."
+      },
+      {
+        "footprintId": "M2",
+        "edge": "bottom",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "reason": "AI placement hint: M2 on the bottom edge."
+      },
+      {
+        "footprintId": "U1",
+        "edge": "right",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "preferredRotationDeg": 270.0,
+        "reason": "AI placement hint: U1 on the right edge."
+      },
+      {
+        "footprintId": "U2",
+        "edge": "right",
+        "maxDistanceMm": 4.0,
+        "strength": "strong",
+        "facingOutward": true,
+        "centeredAlongEdge": false,
+        "preferredRotationDeg": 270.0,
+        "reason": "AI placement hint: U2 on the right edge."
+      }
+    ],
+    "regionHints": [
+      {
+        "footprintId": "U4",
+        "region": "center",
+        "strength": "advisory",
+        "reason": "AI placement hint: U4 in the center region."
+      }
+    ],
+    "keepApart": [],
+    "linearGroups": [],
+    "netRules": [],
+    "compactness": 0.72
+  },
+  "netClasses": [
+    {
+      "name": "Default",
+      "description": "Board Setup defaults",
+      "clearanceMm": 0.2,
+      "traceWidthMm": 0.25,
+      "viaDiameterMm": 0.6,
+      "viaDrillMm": 0.3,
+      "netNames": []
+    },
+    {
+      "name": "power_high",
+      "description": "AI-authored net class",
+      "clearanceMm": 0.3,
+      "traceWidthMm": 0.8,
+      "viaDiameterMm": 0.8,
+      "viaDrillMm": 0.4,
+      "netNames": [
+        "GND",
+        "BUS_RAW",
+        "BAT_FUSED",
+        "MOTOR_5V"
+      ]
+    },
+    {
+      "name": "power_logic",
+      "description": "AI-authored net class",
+      "clearanceMm": 0.2,
+      "traceWidthMm": 0.4,
+      "viaDiameterMm": 0.8,
+      "viaDrillMm": 0.4,
+      "netNames": [
+        "+5V_LOGIC",
+        "+3V3"
+      ]
+    }
+  ],
+  "pageSetup": {
+    "paperSize": "Infinite",
+    "paperPortrait": false
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "revision": 11,
+  "updated_at": "2026-12-28T02:57:23.803949Z",
+  "title": "OpenEDA Robotics – Delivery Robot Controller Rev D",
+  "summary": "Faithful reproduction of ESP32 delivery robot controller: power in, two LM2596 bucks, CP2102 USB-UART, ESP32, DRV8833 carrier, 2x VL53L0X carriers.",
+  "phase": "verify",
+  "now": "Reviewing the entire board placement, routing, footprint constraints, and DRC while preserving the 0.30 mm GND clearance.",
+  "board": {
+    "width_mm": 116.5,
+    "height_mm": 102.5,
+    "notes": "Expanded existing outline 10 mm per side; no component or track moved."
+  },
+  "blocks": [],
+  "links": [],
+  "decisions": [
+    {
+      "title": "Unsourced parts",
+      "choice": "MBR560, fuses, SW1 (ON-OFF-ON), motors, Pololu carriers drawn as generic symbols",
+      "reason": "No catalog part / CAD; not substituted without user approval"
+    },
+    {
+      "title": "Passives",
+      "choice": "0603 ceramics/resistors, SMD electrolytics",
+      "reason": "Defaults"
+    },
+    {
+      "title": "Ground net clearance",
+      "choice": "Keep 0.30 mm",
+      "reason": "User explicitly chose to retain the current clearance."
+    }
+  ],
+  "facts": [
+    {
+      "topic": "Current DRC",
+      "text": "At 0.2 mm board clearance, 9 footprint-internal clearance findings remain on J5, U1, U3, D3 and D4; 2 GND and 1 USB_DP connections remain open. Moving a footprint cannot change its own pad-to-pad clearance."
+    },
+    {
+      "topic": "USB routing",
+      "text": "USB J5-to-U3 routing is long and largely uncoupled; the attempted pair route added redundant copper without resolving the open connection and was reverted."
+    },
+    {
+      "topic": "Placeholder footprints",
+      "text": "Several fuses, diodes, electrolytic capacitors, switch and carriers use generic PinHeader footprints; their physical and current ratings must be verified before fabrication."
+    },
+    {
+      "topic": "Ground routing blocker",
+      "text": "U3.3 is blocked by neighboring USB_DP and RI pads: GND net-class clearance is 0.30 mm while its 0.5 mm-pitch pads leave roughly 0.22 mm between neighboring copper pads; attempted 0.2 mm trace was blocked without changing rules."
+    },
+    {
+      "topic": "Ground zone adjustment",
+      "text": "Extended existing B.Cu GND zone to cover the expanded left-side USB region y=55–80 mm; no footprints or routes moved. DRC and open connection counts unchanged."
+    },
+    {
+      "topic": "USB pair attempt",
+      "text": "Reverted duplicate tracks and vias introduced by unsuccessful USB pair route; no USB connectivity improvement."
+    },
+    {
+      "topic": "CP2102 minimum land width",
+      "text": "CP2102-GMR datasheet p.13 recommends 0.20–0.30 mm perimeter land width at 0.50 mm pitch. Current U3 footprint uses 0.28 mm lands, leaving about 0.22 mm between pads; the bundled alternative uses 0.25 mm lands, leaving 0.25 mm and still fails a 0.30 mm ground clearance. No verified replacement footprint applied."
+    },
+    {
+      "topic": "Regulator footprint clearance",
+      "text": "U1 1.50 mm circular pads on 1.70 mm pitch leave about 0.20 mm; GND’s 0.30 mm constraint flags adjacent pads. U2 uses 1.40 mm pads on 1.71 mm pitch, but its substitute footprint and hole fit for U1 are not yet verified."
+    },
+    {
+      "topic": "Footprint sourcing",
+      "text": "A CP2102-GMR external CAD lookup was unavailable because credentials were not configured. USB connector datasheet PDF had no extractable package dimensions. Keep current parts and footprints until verified."
+    }
+  ],
+  "next_steps": [
+    "Check the complete board and identify safe in-scope fixes.",
+    "Apply targeted fixes and recheck; report any unresolved fabrication or clearance blockers."
+  ],
+  "activity": [
+    {
+      "at": "2026-12-27T12:17:04.609104Z",
+      "text": "Building 5-section schematic"
+    },
+    {
+      "at": "2026-12-27T12:17:04.609104Z",
+      "text": "Phase: Drawing the schematic"
+    },
+    {
+      "at": "2026-12-27T12:17:04.609104Z",
+      "text": "Decided Unsourced parts: MBR560, fuses, SW1 (ON-OFF-ON), motors, Pololu carriers drawn as generic symbols, Passives: 0603 ceramics/resistors, SMD electrolytics"
+    },
+    {
+      "at": "2026-12-27T14:36:45.084366Z",
+      "text": "Checking the existing board outline before expanding it."
+    },
+    {
+      "at": "2026-12-27T14:36:45.084366Z",
+      "text": "Phase: Placing parts"
+    },
+    {
+      "at": "2026-12-27T14:37:03.341390Z",
+      "text": "Expanded the outline; existing clearance errors and open connections remain."
+    },
+    {
+      "at": "2026-12-27T14:37:03.341390Z",
+      "text": "Phase: Checking the design"
+    },
+    {
+      "at": "2026-12-27T14:37:03.341390Z",
+      "text": "Board: 116.5 × 102.5 mm"
+    },
+    {
+      "at": "2026-12-27T14:42:08.246834Z",
+      "text": "Spreading crowded components while preserving the existing circuit; inspect DRC causes and routing impact."
+    },
+    {
+      "at": "2026-12-27T14:42:08.246834Z",
+      "text": "Phase: Placing parts"
+    },
+    {
+      "at": "2026-12-27T14:52:33.586605Z",
+      "text": "Spread USB and sensor groups and rerouted affected nets; investigating remaining footprint-clearance and open-net issues."
+    },
+    {
+      "at": "2026-12-27T14:52:33.586605Z",
+      "text": "Phase: Routing"
+    },
+    {
+      "at": "2026-12-28T02:46:43.365278Z",
+      "text": "Reviewing saved board clearances, placement, and remaining unrouted connections."
+    },
+    {
+      "at": "2026-12-28T02:46:43.365278Z",
+      "text": "Phase: Placing parts"
+    },
+    {
+      "at": "2026-12-28T02:50:16.542430Z",
+      "text": "USB pair attempt could not improve connectivity and was reverted; investigating ground access and footprint errors."
+    },
+    {
+      "at": "2026-12-28T02:50:16.542430Z",
+      "text": "Phase: Routing"
+    },
+    {
+      "at": "2026-12-28T02:50:16.542430Z",
+      "text": "Worked out Current DRC, USB routing, Placeholder footprints"
+    },
+    {
+      "at": "2026-12-28T02:51:05.978832Z",
+      "text": "Extended the existing back-side ground zone into the widened USB-side area; checking the remaining clearance blockers."
+    },
+    {
+      "at": "2026-12-28T02:51:05.978832Z",
+      "text": "Worked out Ground routing blocker, Ground zone adjustment, USB pair attempt"
+    },
+    {
+      "at": "2026-12-28T02:53:02.458047Z",
+      "text": "Preserving 0.30 mm ground clearance; investigating manufacturer-compatible footprint alternatives without changing components."
+    },
+    {
+      "at": "2026-12-28T02:53:02.458047Z",
+      "text": "Phase: Placing parts"
+    },
+    {
+      "at": "2026-12-28T02:53:02.458047Z",
+      "text": "Decided Ground net clearance: Keep 0.30 mm"
+    },
+    {
+      "at": "2026-12-28T02:53:30.833065Z",
+      "text": "Held 0.30 mm GND clearance; investigated CP2102 and regulator footprints without changing components or relaxing rules."
+    },
+    {
+      "at": "2026-12-28T02:53:30.833065Z",
+      "text": "Worked out CP2102 minimum land width, Regulator footprint clearance, Footprint sourcing"
+    },
+    {
+      "at": "2026-12-28T02:57:23.803949Z",
+      "text": "Reviewing the entire board placement, routing, footprint constraints, and DRC while preserving the 0.30 mm GND clearance."
+    },
+    {
+      "at": "2026-12-28T02:57:23.803949Z",
+      "text": "Phase: Checking the design"
+    }
+  ]
+}

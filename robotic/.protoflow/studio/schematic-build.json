@@ -1,0 +1,2828 @@
+{
+  "version": 1,
+  "document": "robotic.kicad_sch",
+  "schematic": "robotic.kicad_sch",
+  "sha256": "0d493dcdba464a508db1ade26036d489a990d35b5cfbdd990a82e56c02f8109f",
+  "sheets": {
+    "robotic-sheet-1.kicad_sch": "70601edb021b92d5b95650d0aa478c587c176fc80f0a7b699f35f073c4a1fbb4",
+    "robotic-sheet-2.kicad_sch": "d57d04dfce30ba63ad6e0d188f47454cf99c2c9fd85fedc0a51ecd05a3ddec8d",
+    "robotic-sheet-3.kicad_sch": "92b85f9a3d47327b54f8d96243742255198c07000cbf44b9b2cdb58c411d7378"
+  },
+  "root_uuid": "d5aa9626-001a-4a16-a2fa-eb990e646713",
+  "updated_at": "2026-12-27T12:25:48.559189Z",
+  "spec": {
+    "title": "OpenEDA Robotics – Delivery Robot Controller",
+    "rev": "D",
+    "company": "OpenEDA Robotics",
+    "rails": [
+      "+3V3",
+      "+5V_LOGIC",
+      "BUS_RAW",
+      "VLOG_IN",
+      "MOTOR_5V"
+    ],
+    "symbols": {
+      "TB": {
+        "lcsc": "C8465",
+        "right": [
+          "1",
+          "2"
+        ]
+      },
+      "HDR": {
+        "lcsc": "C492401",
+        "left": [
+          "1",
+          "2"
+        ]
+      },
+      "SW1S": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "12V",
+            "type": "passive"
+          },
+          {
+            "number": "2",
+            "name": "COM",
+            "type": "passive"
+          },
+          {
+            "number": "3",
+            "name": "BAT",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "12V",
+          "BAT"
+        ],
+        "right": [
+          "COM"
+        ],
+        "reference": "SW",
+        "value": "ON-OFF-ON"
+      },
+      "LM5": {
+        "lcsc": "C55064338",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2",
+          "4"
+        ],
+        "bottom": [
+          "3",
+          "5"
+        ]
+      },
+      "LM33": {
+        "lcsc": "C2977089",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2",
+          "4"
+        ],
+        "bottom": [
+          "3",
+          "5"
+        ]
+      },
+      "IND": {
+        "lcsc": "C9400",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2"
+        ]
+      },
+      "USBC": {
+        "lcsc": "C165948",
+        "right": [
+          "A6",
+          "B6",
+          "A7",
+          "B7",
+          "A5",
+          "A4B9",
+          "B4A9"
+        ],
+        "left": [
+          "A8",
+          "B8",
+          "",
+          "B5"
+        ],
+        "bottom": [
+          "A1B12",
+          "B1A12",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "ESD": {
+        "lcsc": "C85402",
+        "left": [
+          "C"
+        ],
+        "right": [
+          "A"
+        ]
+      },
+      "CP": {
+        "lcsc": "C6568",
+        "left": [
+          "8",
+          "4",
+          "5",
+          "",
+          "9"
+        ],
+        "right": [
+          "26",
+          "25"
+        ],
+        "top": [
+          "6",
+          "7"
+        ],
+        "bottom": [
+          "3",
+          "29"
+        ]
+      },
+      "ESP": {
+        "lcsc": "C701341",
+        "top": [
+          "2"
+        ],
+        "bottom": [
+          "1",
+          "15",
+          "38",
+          "39"
+        ],
+        "left": [
+          "3",
+          "25"
+        ],
+        "right": [
+          "10",
+          "11",
+          "12",
+          "13",
+          "8",
+          "9",
+          "33",
+          "36",
+          "34",
+          "35"
+        ]
+      },
+      "TACT": {
+        "lcsc": "C318884",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "4"
+        ]
+      },
+      "SLIDE": {
+        "lcsc": "C22355741",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2"
+        ],
+        "bottom": [
+          "3"
+        ]
+      },
+      "DRV": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "VIN",
+            "type": "power_in"
+          },
+          {
+            "number": "2",
+            "name": "GND",
+            "type": "power_in"
+          },
+          {
+            "number": "3",
+            "name": "GND",
+            "type": "power_in"
+          },
+          {
+            "number": "4",
+            "name": "nSLEEP",
+            "type": "passive"
+          },
+          {
+            "number": "5",
+            "name": "nFAULT",
+            "type": "passive"
+          },
+          {
+            "number": "6",
+            "name": "AIN1",
+            "type": "passive"
+          },
+          {
+            "number": "7",
+            "name": "AIN2",
+            "type": "passive"
+          },
+          {
+            "number": "8",
+            "name": "BIN1",
+            "type": "passive"
+          },
+          {
+            "number": "9",
+            "name": "BIN2",
+            "type": "passive"
+          },
+          {
+            "number": "10",
+            "name": "AOUT1",
+            "type": "passive"
+          },
+          {
+            "number": "11",
+            "name": "AOUT2",
+            "type": "passive"
+          },
+          {
+            "number": "12",
+            "name": "BOUT1",
+            "type": "passive"
+          },
+          {
+            "number": "13",
+            "name": "BOUT2",
+            "type": "passive"
+          }
+        ],
+        "top": [
+          "VIN"
+        ],
+        "bottom": [
+          "GND"
+        ],
+        "left": [
+          "AIN1",
+          "",
+          "AIN2",
+          "",
+          "BIN1",
+          "",
+          "BIN2",
+          "",
+          "",
+          "nSLEEP",
+          "",
+          "nFAULT"
+        ],
+        "right": [
+          "AOUT1",
+          "",
+          "AOUT2",
+          "",
+          "BOUT1",
+          "",
+          "BOUT2"
+        ],
+        "reference": "A",
+        "value": "Pololu 2130 DRV8833"
+      },
+      "MOT": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "+",
+            "type": "passive"
+          },
+          {
+            "number": "2",
+            "name": "-",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "1",
+          "2"
+        ],
+        "reference": "M",
+        "value": "DC BO Motor"
+      },
+      "VL": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "VIN",
+            "type": "power_in"
+          },
+          {
+            "number": "2",
+            "name": "GND",
+            "type": "power_in"
+          },
+          {
+            "number": "3",
+            "name": "SDA",
+            "type": "passive"
+          },
+          {
+            "number": "4",
+            "name": "SCL",
+            "type": "passive"
+          },
+          {
+            "number": "5",
+            "name": "XSHUT",
+            "type": "passive"
+          },
+          {
+            "number": "6",
+            "name": "GPIO1",
+            "type": "passive"
+          },
+          {
+            "number": "7",
+            "name": "VDD",
+            "type": "passive"
+          }
+        ],
+        "top": [
+          "VIN"
+        ],
+        "bottom": [
+          "GND"
+        ],
+        "left": [
+          "SDA",
+          "SCL",
+          "XSHUT"
+        ],
+        "right": [
+          "GPIO1",
+          "VDD"
+        ],
+        "reference": "A",
+        "value": "Pololu 2490 VL53L0X"
+      }
+    },
+    "sections": [
+      {
+        "id": "in",
+        "title": "01. Input Power and Battery Interface",
+        "color": "red",
+        "notes": [
+          "SW1: SPDT ON-OFF-ON, break-before-make. Manual source selection only; no automatic power switching.",
+          "J3: external 12.6V CC/CV charger input (to BAT_FUSED via F3)."
+        ],
+        "parts": [
+          {
+            "ref": "J1",
+            "symbol": "TB",
+            "value": "12V DC IN",
+            "at": [
+              0,
+              0
+            ]
+          },
+          {
+            "ref": "J2",
+            "symbol": "TB",
+            "value": "3S Li-ion (protected)",
+            "at": [
+              0,
+              10
+            ]
+          },
+          {
+            "ref": "J3",
+            "symbol": "TB",
+            "value": "12.6V CC/CV CHG",
+            "at": [
+              0,
+              18
+            ]
+          },
+          {
+            "ref": "F1",
+            "symbol": "Fuse",
+            "value": "15A"
+          },
+          {
+            "ref": "F2",
+            "symbol": "Fuse",
+            "value": "15A"
+          },
+          {
+            "ref": "F3",
+            "symbol": "Fuse",
+            "value": "2A"
+          },
+          {
+            "ref": "F4",
+            "symbol": "Fuse",
+            "value": "2A",
+            "at": [
+              52,
+              8
+            ]
+          },
+          {
+            "ref": "SW1",
+            "symbol": "SW1S",
+            "value": "ON-OFF-ON",
+            "at": [
+              26,
+              4
+            ]
+          },
+          {
+            "ref": "C1",
+            "symbol": "C_Polarized",
+            "value": "2200uF 35V",
+            "lcsc": "C3829879"
+          },
+          {
+            "ref": "C2",
+            "symbol": "C",
+            "value": "100nF 50V",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J1.2": "GND",
+              "J2.2": "GND",
+              "J3.2": "GND"
+            }
+          },
+          {
+            "chain": [
+              "J1.1",
+              "F1",
+              "SW1.12V"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "J2.1",
+              "F2",
+              "@BAT_FUSED"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "J3.1",
+              "F3",
+              "@BAT_FUSED"
+            ],
+            "dir": "right"
+          },
+          {
+            "wire": [
+              "@BAT_FUSED",
+              "SW1.BAT"
+            ],
+            "net": "BAT_FUSED"
+          },
+          {
+            "decouple": {
+              "pin": "SW1.COM",
+              "rail": "BUS_RAW",
+              "caps": [
+                "C1",
+                "C2"
+              ],
+              "side": "right"
+            }
+          },
+          {
+            "attach": {
+              "F4.1": "BUS_RAW",
+              "F4.2": "VLOG_IN"
+            }
+          }
+        ]
+      },
+      {
+        "id": "reg",
+        "title": "02. Voltage Regulation",
+        "color": "green",
+        "notes": [
+          "U1 and U2 operate independently from VLOG_IN. ON/OFF tied to GND = always enabled.",
+          "FB pins sense their own output rails (fixed-output LM2596)."
+        ],
+        "parts": [
+          {
+            "ref": "U1",
+            "symbol": "LM5",
+            "value": "LM2596T-5.0",
+            "at": [
+              10,
+              4
+            ]
+          },
+          {
+            "ref": "L1",
+            "symbol": "IND",
+            "value": "33uH 5A"
+          },
+          {
+            "ref": "D1",
+            "symbol": "D_Schottky",
+            "value": "MBR560",
+            "in": "K",
+            "out": "A"
+          },
+          {
+            "ref": "C3",
+            "symbol": "C_Polarized",
+            "value": "680uF 35V",
+            "lcsc": "C2980172"
+          },
+          {
+            "ref": "C4",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C5",
+            "symbol": "C_Polarized",
+            "value": "330uF 16V low ESR",
+            "lcsc": "C47023104"
+          },
+          {
+            "ref": "J4",
+            "symbol": "HDR",
+            "value": "5V AUX OUT",
+            "at": [
+              44,
+              6
+            ]
+          },
+          {
+            "ref": "U2",
+            "symbol": "LM33",
+            "value": "LM2596T-3.3",
+            "at": [
+              10,
+              34
+            ]
+          },
+          {
+            "ref": "L2",
+            "symbol": "IND",
+            "value": "33uH 5A"
+          },
+          {
+            "ref": "D2",
+            "symbol": "D_Schottky",
+            "value": "MBR560",
+            "in": "K",
+            "out": "A"
+          },
+          {
+            "ref": "C6",
+            "symbol": "C_Polarized",
+            "value": "680uF 35V",
+            "lcsc": "C2980172"
+          },
+          {
+            "ref": "C7",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C8",
+            "symbol": "C_Polarized",
+            "value": "330uF 16V low ESR",
+            "lcsc": "C47023104"
+          }
+        ],
+        "connect": [
+          {
+            "decouple": {
+              "pin": "U1.1",
+              "rail": "VLOG_IN",
+              "caps": [
+                "C3",
+                "C4"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U1.3",
+                "U1.5"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "U1.2",
+              "@SW_5V",
+              "L1",
+              "@+5V_LOGIC"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "@SW_5V",
+              "D1",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "@+5V_LOGIC",
+              "C5",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U1.4",
+              "@+5V_LOGIC"
+            ],
+            "net": "+5V_LOGIC"
+          },
+          {
+            "attach": {
+              "J4.1": "+5V_LOGIC",
+              "J4.2": "GND"
+            }
+          },
+          {
+            "decouple": {
+              "pin": "U2.1",
+              "rail": "VLOG_IN",
+              "caps": [
+                "C6",
+                "C7"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U2.3",
+                "U2.5"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "U2.2",
+              "@SW_3V3",
+              "L2",
+              "@+3V3"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "@SW_3V3",
+              "D2",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "@+3V3",
+              "C8",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U2.4",
+              "@+3V3"
+            ],
+            "net": "+3V3"
+          }
+        ]
+      },
+      {
+        "id": "mcu",
+        "title": "03. ESP32 and USB Communication",
+        "color": "blue",
+        "notes": [
+          "Keep antenna end of U4 clear of copper, components and board edge (antenna keep-out).",
+          "USB is for programming/communication only: USB_VBUS is NOT connected to +5V_LOGIC.",
+          "DTR and RTS are unused."
+        ],
+        "parts": [
+          {
+            "ref": "J5",
+            "symbol": "USBC",
+            "value": "USB-C 2.0",
+            "at": [
+              0,
+              0
+            ]
+          },
+          {
+            "ref": "R2",
+            "symbol": "R",
+            "value": "5.1k",
+            "lcsc": "C23186",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R3",
+            "symbol": "R",
+            "value": "5.1k",
+            "lcsc": "C23186",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "D3",
+            "symbol": "ESD",
+            "value": "PESD5V0S1UL",
+            "at": [
+              84,
+              18
+            ]
+          },
+          {
+            "ref": "D4",
+            "symbol": "ESD",
+            "value": "PESD5V0S1UL",
+            "at": [
+              96,
+              18
+            ]
+          },
+          {
+            "ref": "U3",
+            "symbol": "CP",
+            "value": "CP2102-GM",
+            "at": [
+              26,
+              2
+            ]
+          },
+          {
+            "ref": "R1",
+            "symbol": "R",
+            "value": "499R",
+            "lcsc": "C137714",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R4",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C25804",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "C9",
+            "symbol": "C",
+            "value": "4.7uF",
+            "lcsc": "C19666",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C10",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C11",
+            "symbol": "C",
+            "value": "1uF",
+            "lcsc": "C15849",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C12",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "U4",
+            "symbol": "ESP",
+            "value": "ESP32-WROOM-32E",
+            "at": [
+              66,
+              4
+            ]
+          },
+          {
+            "ref": "C13",
+            "symbol": "C",
+            "value": "10uF",
+            "lcsc": "C19702",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C14",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "R5",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C25804",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "C15",
+            "symbol": "C",
+            "value": "1uF",
+            "lcsc": "C15849",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "SW3",
+            "symbol": "TACT",
+            "value": "RESET"
+          },
+          {
+            "ref": "R6",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C25804",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "SW4",
+            "symbol": "TACT",
+            "value": "BOOT"
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J5.A6": "USB_DP",
+              "J5.B6": "USB_DP",
+              "J5.A7": "USB_DN",
+              "J5.B7": "USB_DN",
+              "J5.A4B9": "USB_VBUS",
+              "J5.B4A9": "USB_VBUS"
+            }
+          },
+          {
+            "nc": [
+              "J5.A8",
+              "J5.B8"
+            ]
+          },
+          {
+            "chain": [
+              "J5.A5",
+              "R2",
+              "GND"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "J5.B5",
+              "R3",
+              "GND"
+            ],
+            "dir": "left"
+          },
+          {
+            "bus": {
+              "pins": [
+                "J5.A1B12",
+                "J5.B1A12",
+                "J5.1",
+                "J5.2",
+                "J5.3",
+                "J5.4"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "attach": {
+              "D3.C": "USB_DP",
+              "D3.A": "GND",
+              "D4.C": "USB_DN",
+              "D4.A": "GND"
+            }
+          },
+          {
+            "attach": {
+              "U3.4": "USB_DP",
+              "U3.5": "USB_DN",
+              "U3.8": "USB_VBUS"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U3.3",
+                "U3.29"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "decouple": {
+              "pin": "U3.6",
+              "rail": "+3V3",
+              "caps": [
+                "C9",
+                "C10",
+                "C11",
+                "C12"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "wire": [
+              "U3.7",
+              "U3.6"
+            ],
+            "net": "+3V3"
+          },
+          {
+            "chain": [
+              "U3.9",
+              "R4",
+              "+3V3"
+            ],
+            "dir": "left"
+          },
+          {
+            "nc": [
+              "U3.1",
+              "U3.2",
+              "U3.10",
+              "U3.11",
+              "U3.12",
+              "U3.13",
+              "U3.14",
+              "U3.15",
+              "U3.16",
+              "U3.17",
+              "U3.18",
+              "U3.19",
+              "U3.20",
+              "U3.21",
+              "U3.22",
+              "U3.23",
+              "U3.24",
+              "U3.27",
+              "U3.28"
+            ]
+          },
+          {
+            "attach": {
+              "U3.26": "UART_RX"
+            }
+          },
+          {
+            "chain": [
+              "U3.25",
+              "R1",
+              "UART_TX"
+            ],
+            "dir": "right"
+          },
+          {
+            "decouple": {
+              "pin": "U4.2",
+              "rail": "+3V3",
+              "caps": [
+                "C13",
+                "C14"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U4.1",
+                "U4.15",
+                "U4.38",
+                "U4.39"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "+3V3",
+              "R5",
+              "@EN",
+              "C15",
+              "GND"
+            ],
+            "at": [
+              52,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U4.3",
+              "@EN"
+            ],
+            "net": "EN"
+          },
+          {
+            "chain": [
+              "@EN",
+              "SW3",
+              "GND"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "+3V3",
+              "R6",
+              "@GPIO0",
+              "SW4",
+              "GND"
+            ],
+            "at": [
+              58,
+              14
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U4.25",
+              "@GPIO0"
+            ],
+            "net": "GPIO0"
+          },
+          {
+            "attach": {
+              "U4.10": "AIN1",
+              "U4.11": "AIN2",
+              "U4.12": "BIN1",
+              "U4.13": "BIN2",
+              "U4.8": "X_L",
+              "U4.9": "X_R",
+              "U4.33": "SDA",
+              "U4.36": "SCL",
+              "U4.34": "UART_RX",
+              "U4.35": "UART_TX"
+            }
+          },
+          {
+            "nc": [
+              "U4.4",
+              "U4.5",
+              "U4.6",
+              "U4.7",
+              "U4.14",
+              "U4.16",
+              "U4.17",
+              "U4.18",
+              "U4.19",
+              "U4.20",
+              "U4.21",
+              "U4.22",
+              "U4.23",
+              "U4.24",
+              "U4.26",
+              "U4.27",
+              "U4.28",
+              "U4.29",
+              "U4.30",
+              "U4.31",
+              "U4.32",
+              "U4.37"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "motor",
+        "title": "04. Dual Motor Control",
+        "color": "orange",
+        "notes": [
+          "J6 is an independent 5V motor supply. MOTOR_5V is isolated from all other positive rails.",
+          "F5 value TBD (not specified in the reference). SW2 maintained: closed = nSLEEP to GND (driver asleep); nFAULT unconnected."
+        ],
+        "parts": [
+          {
+            "ref": "J6",
+            "symbol": "TB",
+            "value": "5V MOTOR IN",
+            "at": [
+              0,
+              0
+            ]
+          },
+          {
+            "ref": "F5",
+            "symbol": "Fuse",
+            "value": "TBD"
+          },
+          {
+            "ref": "C16",
+            "symbol": "C_Polarized",
+            "value": "470uF 16V",
+            "lcsc": "C46550400"
+          },
+          {
+            "ref": "A1",
+            "symbol": "DRV",
+            "value": "Pololu 2130 DRV8833",
+            "at": [
+              26,
+              8
+            ]
+          },
+          {
+            "ref": "R7",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R8",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R9",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R10",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "SW2",
+            "symbol": "SLIDE",
+            "value": "SLEEP SW",
+            "at": [
+              4,
+              22
+            ],
+            "in": "2",
+            "out": "1"
+          },
+          {
+            "ref": "M1",
+            "symbol": "MOT",
+            "value": "Left DC BO Motor",
+            "at": [
+              46,
+              6
+            ]
+          },
+          {
+            "ref": "M2",
+            "symbol": "MOT",
+            "value": "Right DC BO Motor",
+            "at": [
+              46,
+              14
+            ]
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J6.2": "GND"
+            }
+          },
+          {
+            "chain": [
+              "J6.1",
+              "F5",
+              "@MOTOR_5V"
+            ],
+            "dir": "right"
+          },
+          {
+            "decouple": {
+              "pin": "A1.VIN",
+              "rail": "MOTOR_5V",
+              "caps": [
+                "C16"
+              ],
+              "side": "right"
+            }
+          },
+          {
+            "wire": [
+              "@MOTOR_5V",
+              "A1.VIN"
+            ],
+            "net": "MOTOR_5V"
+          },
+          {
+            "bus": {
+              "pins": [
+                "A1.2",
+                "A1.3"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "A1.AIN1",
+              "R7",
+              "AIN1"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.AIN2",
+              "R8",
+              "AIN2"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.BIN1",
+              "R9",
+              "BIN1"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.BIN2",
+              "R10",
+              "BIN2"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.nSLEEP",
+              "SW2",
+              "GND"
+            ],
+            "dir": "left"
+          },
+          {
+            "nc": [
+              "A1.nFAULT",
+              "SW2.3"
+            ]
+          },
+          {
+            "wire": [
+              "A1.AOUT1",
+              "M1.1"
+            ],
+            "net": "AOUT1"
+          },
+          {
+            "wire": [
+              "A1.AOUT2",
+              "M1.2"
+            ],
+            "net": "AOUT2"
+          },
+          {
+            "wire": [
+              "A1.BOUT1",
+              "M2.1"
+            ],
+            "net": "BOUT1"
+          },
+          {
+            "wire": [
+              "A1.BOUT2",
+              "M2.2"
+            ],
+            "net": "BOUT2"
+          }
+        ]
+      },
+      {
+        "id": "obst",
+        "title": "05. Obstacle Detection",
+        "color": "teal",
+        "notes": [
+          "XSHUT is open-drain controlled: drive GPIO32/GPIO33 low to hold a sensor in reset, release (Hi-Z / input) to enable it. Do not drive XSHUT high.",
+          "Boot sequence: hold both sensors in reset, release the left sensor, assign address 0x30 over I2C, then release the right sensor (stays at default 0x29).",
+          "Carrier I2C pull-ups are used; VDD and GPIO1 are left unconnected."
+        ],
+        "parts": [
+          {
+            "ref": "A3",
+            "symbol": "VL",
+            "value": "VL53L0X Left (0x30)",
+            "at": [
+              2,
+              8
+            ]
+          },
+          {
+            "ref": "A4",
+            "symbol": "VL",
+            "value": "VL53L0X Right (0x29)",
+            "at": [
+              24,
+              8
+            ]
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "A3.VIN": "+3V3",
+              "A3.GND": "GND",
+              "A3.SDA": "SDA",
+              "A3.SCL": "SCL",
+              "A3.XSHUT": "X_L",
+              "A4.VIN": "+3V3",
+              "A4.GND": "GND",
+              "A4.SDA": "SDA",
+              "A4.SCL": "SCL",
+              "A4.XSHUT": "X_R"
+            }
+          },
+          {
+            "nc": [
+              "A3.GPIO1",
+              "A3.VDD",
+              "A4.GPIO1",
+              "A4.VDD"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "built_spec": {
+    "title": "OpenEDA Robotics – Delivery Robot Controller",
+    "rev": "D",
+    "company": "OpenEDA Robotics",
+    "rails": [
+      "+3V3",
+      "+5V_LOGIC",
+      "BUS_RAW",
+      "VLOG_IN",
+      "MOTOR_5V"
+    ],
+    "symbols": {
+      "TB": {
+        "lcsc": "C8465",
+        "right": [
+          "1",
+          "2"
+        ]
+      },
+      "HDR": {
+        "lcsc": "C492401",
+        "left": [
+          "1",
+          "2"
+        ]
+      },
+      "SW1S": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "12V",
+            "type": "passive"
+          },
+          {
+            "number": "2",
+            "name": "COM",
+            "type": "passive"
+          },
+          {
+            "number": "3",
+            "name": "BAT",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "12V",
+          "BAT"
+        ],
+        "right": [
+          "COM"
+        ],
+        "reference": "SW",
+        "value": "ON-OFF-ON"
+      },
+      "LM5": {
+        "lcsc": "C55064338",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2",
+          "4"
+        ],
+        "bottom": [
+          "3",
+          "5"
+        ]
+      },
+      "LM33": {
+        "lcsc": "C2977089",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2",
+          "4"
+        ],
+        "bottom": [
+          "3",
+          "5"
+        ]
+      },
+      "IND": {
+        "lcsc": "C9400",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2"
+        ]
+      },
+      "USBC": {
+        "lcsc": "C165948",
+        "right": [
+          "A6",
+          "B6",
+          "A7",
+          "B7",
+          "A5",
+          "A4B9",
+          "B4A9"
+        ],
+        "left": [
+          "A8",
+          "B8",
+          "",
+          "B5"
+        ],
+        "bottom": [
+          "A1B12",
+          "B1A12",
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      },
+      "ESD": {
+        "lcsc": "C85402",
+        "left": [
+          "C"
+        ],
+        "right": [
+          "A"
+        ]
+      },
+      "CP": {
+        "lcsc": "C6568",
+        "left": [
+          "8",
+          "4",
+          "5",
+          "",
+          "9"
+        ],
+        "right": [
+          "26",
+          "25"
+        ],
+        "top": [
+          "6",
+          "7"
+        ],
+        "bottom": [
+          "3",
+          "29"
+        ]
+      },
+      "ESP": {
+        "lcsc": "C701341",
+        "top": [
+          "2"
+        ],
+        "bottom": [
+          "1",
+          "15",
+          "38",
+          "39"
+        ],
+        "left": [
+          "3",
+          "25"
+        ],
+        "right": [
+          "10",
+          "11",
+          "12",
+          "13",
+          "8",
+          "9",
+          "33",
+          "36",
+          "34",
+          "35"
+        ]
+      },
+      "TACT": {
+        "lcsc": "C318884",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "4"
+        ]
+      },
+      "SLIDE": {
+        "lcsc": "C22355741",
+        "left": [
+          "1"
+        ],
+        "right": [
+          "2"
+        ],
+        "bottom": [
+          "3"
+        ]
+      },
+      "DRV": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "VIN",
+            "type": "power_in"
+          },
+          {
+            "number": "2",
+            "name": "GND",
+            "type": "power_in"
+          },
+          {
+            "number": "3",
+            "name": "GND",
+            "type": "power_in"
+          },
+          {
+            "number": "4",
+            "name": "nSLEEP",
+            "type": "passive"
+          },
+          {
+            "number": "5",
+            "name": "nFAULT",
+            "type": "passive"
+          },
+          {
+            "number": "6",
+            "name": "AIN1",
+            "type": "passive"
+          },
+          {
+            "number": "7",
+            "name": "AIN2",
+            "type": "passive"
+          },
+          {
+            "number": "8",
+            "name": "BIN1",
+            "type": "passive"
+          },
+          {
+            "number": "9",
+            "name": "BIN2",
+            "type": "passive"
+          },
+          {
+            "number": "10",
+            "name": "AOUT1",
+            "type": "passive"
+          },
+          {
+            "number": "11",
+            "name": "AOUT2",
+            "type": "passive"
+          },
+          {
+            "number": "12",
+            "name": "BOUT1",
+            "type": "passive"
+          },
+          {
+            "number": "13",
+            "name": "BOUT2",
+            "type": "passive"
+          }
+        ],
+        "top": [
+          "VIN"
+        ],
+        "bottom": [
+          "GND"
+        ],
+        "left": [
+          "AIN1",
+          "",
+          "AIN2",
+          "",
+          "BIN1",
+          "",
+          "BIN2",
+          "",
+          "",
+          "nSLEEP",
+          "",
+          "nFAULT"
+        ],
+        "right": [
+          "AOUT1",
+          "",
+          "AOUT2",
+          "",
+          "BOUT1",
+          "",
+          "BOUT2"
+        ],
+        "reference": "A",
+        "value": "Pololu 2130 DRV8833"
+      },
+      "MOT": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "+",
+            "type": "passive"
+          },
+          {
+            "number": "2",
+            "name": "-",
+            "type": "passive"
+          }
+        ],
+        "left": [
+          "1",
+          "2"
+        ],
+        "reference": "M",
+        "value": "DC BO Motor"
+      },
+      "VL": {
+        "pins": [
+          {
+            "number": "1",
+            "name": "VIN",
+            "type": "power_in"
+          },
+          {
+            "number": "2",
+            "name": "GND",
+            "type": "power_in"
+          },
+          {
+            "number": "3",
+            "name": "SDA",
+            "type": "passive"
+          },
+          {
+            "number": "4",
+            "name": "SCL",
+            "type": "passive"
+          },
+          {
+            "number": "5",
+            "name": "XSHUT",
+            "type": "passive"
+          },
+          {
+            "number": "6",
+            "name": "GPIO1",
+            "type": "passive"
+          },
+          {
+            "number": "7",
+            "name": "VDD",
+            "type": "passive"
+          }
+        ],
+        "top": [
+          "VIN"
+        ],
+        "bottom": [
+          "GND"
+        ],
+        "left": [
+          "SDA",
+          "SCL",
+          "XSHUT"
+        ],
+        "right": [
+          "GPIO1",
+          "VDD"
+        ],
+        "reference": "A",
+        "value": "Pololu 2490 VL53L0X"
+      }
+    },
+    "sections": [
+      {
+        "id": "in",
+        "title": "01. Input Power and Battery Interface",
+        "color": "red",
+        "notes": [
+          "SW1: SPDT ON-OFF-ON, break-before-make. Manual source selection only; no automatic power switching.",
+          "J3: external 12.6V CC/CV charger input (to BAT_FUSED via F3)."
+        ],
+        "parts": [
+          {
+            "ref": "J1",
+            "symbol": "TB",
+            "value": "12V DC IN",
+            "at": [
+              0,
+              0
+            ]
+          },
+          {
+            "ref": "J2",
+            "symbol": "TB",
+            "value": "3S Li-ion (protected)",
+            "at": [
+              0,
+              10
+            ]
+          },
+          {
+            "ref": "J3",
+            "symbol": "TB",
+            "value": "12.6V CC/CV CHG",
+            "at": [
+              0,
+              18
+            ]
+          },
+          {
+            "ref": "F1",
+            "symbol": "Fuse",
+            "value": "15A"
+          },
+          {
+            "ref": "F2",
+            "symbol": "Fuse",
+            "value": "15A"
+          },
+          {
+            "ref": "F3",
+            "symbol": "Fuse",
+            "value": "2A"
+          },
+          {
+            "ref": "F4",
+            "symbol": "Fuse",
+            "value": "2A",
+            "at": [
+              52,
+              8
+            ]
+          },
+          {
+            "ref": "SW1",
+            "symbol": "SW1S",
+            "value": "ON-OFF-ON",
+            "at": [
+              26,
+              4
+            ]
+          },
+          {
+            "ref": "C1",
+            "symbol": "C_Polarized",
+            "value": "2200uF 35V",
+            "lcsc": "C3829879"
+          },
+          {
+            "ref": "C2",
+            "symbol": "C",
+            "value": "100nF 50V",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J1.2": "GND",
+              "J2.2": "GND",
+              "J3.2": "GND"
+            }
+          },
+          {
+            "chain": [
+              "J1.1",
+              "F1",
+              "SW1.12V"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "J2.1",
+              "F2",
+              "@BAT_FUSED"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "J3.1",
+              "F3",
+              "@BAT_FUSED"
+            ],
+            "dir": "right"
+          },
+          {
+            "wire": [
+              "@BAT_FUSED",
+              "SW1.BAT"
+            ],
+            "net": "BAT_FUSED"
+          },
+          {
+            "decouple": {
+              "pin": "SW1.COM",
+              "rail": "BUS_RAW",
+              "caps": [
+                "C1",
+                "C2"
+              ],
+              "side": "right"
+            }
+          },
+          {
+            "attach": {
+              "F4.1": "BUS_RAW",
+              "F4.2": "VLOG_IN"
+            }
+          }
+        ]
+      },
+      {
+        "id": "reg",
+        "title": "02. Voltage Regulation",
+        "color": "green",
+        "notes": [
+          "U1 and U2 operate independently from VLOG_IN. ON/OFF tied to GND = always enabled.",
+          "FB pins sense their own output rails (fixed-output LM2596)."
+        ],
+        "parts": [
+          {
+            "ref": "U1",
+            "symbol": "LM5",
+            "value": "LM2596T-5.0",
+            "at": [
+              10,
+              4
+            ]
+          },
+          {
+            "ref": "L1",
+            "symbol": "IND",
+            "value": "33uH 5A"
+          },
+          {
+            "ref": "D1",
+            "symbol": "D_Schottky",
+            "value": "MBR560",
+            "in": "K",
+            "out": "A"
+          },
+          {
+            "ref": "C3",
+            "symbol": "C_Polarized",
+            "value": "680uF 35V",
+            "lcsc": "C2980172"
+          },
+          {
+            "ref": "C4",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C5",
+            "symbol": "C_Polarized",
+            "value": "330uF 16V low ESR",
+            "lcsc": "C47023104"
+          },
+          {
+            "ref": "J4",
+            "symbol": "HDR",
+            "value": "5V AUX OUT",
+            "at": [
+              44,
+              6
+            ]
+          },
+          {
+            "ref": "U2",
+            "symbol": "LM33",
+            "value": "LM2596T-3.3",
+            "at": [
+              10,
+              34
+            ]
+          },
+          {
+            "ref": "L2",
+            "symbol": "IND",
+            "value": "33uH 5A"
+          },
+          {
+            "ref": "D2",
+            "symbol": "D_Schottky",
+            "value": "MBR560",
+            "in": "K",
+            "out": "A"
+          },
+          {
+            "ref": "C6",
+            "symbol": "C_Polarized",
+            "value": "680uF 35V",
+            "lcsc": "C2980172"
+          },
+          {
+            "ref": "C7",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C8",
+            "symbol": "C_Polarized",
+            "value": "330uF 16V low ESR",
+            "lcsc": "C47023104"
+          }
+        ],
+        "connect": [
+          {
+            "decouple": {
+              "pin": "U1.1",
+              "rail": "VLOG_IN",
+              "caps": [
+                "C3",
+                "C4"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U1.3",
+                "U1.5"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "U1.2",
+              "@SW_5V",
+              "L1",
+              "@+5V_LOGIC"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "@SW_5V",
+              "D1",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "@+5V_LOGIC",
+              "C5",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U1.4",
+              "@+5V_LOGIC"
+            ],
+            "net": "+5V_LOGIC"
+          },
+          {
+            "attach": {
+              "J4.1": "+5V_LOGIC",
+              "J4.2": "GND"
+            }
+          },
+          {
+            "decouple": {
+              "pin": "U2.1",
+              "rail": "VLOG_IN",
+              "caps": [
+                "C6",
+                "C7"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U2.3",
+                "U2.5"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "U2.2",
+              "@SW_3V3",
+              "L2",
+              "@+3V3"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "@SW_3V3",
+              "D2",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "chain": [
+              "@+3V3",
+              "C8",
+              "GND"
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U2.4",
+              "@+3V3"
+            ],
+            "net": "+3V3"
+          }
+        ]
+      },
+      {
+        "id": "mcu",
+        "title": "03. ESP32 and USB Communication",
+        "color": "blue",
+        "notes": [
+          "Keep antenna end of U4 clear of copper, components and board edge (antenna keep-out).",
+          "USB is for programming/communication only: USB_VBUS is NOT connected to +5V_LOGIC.",
+          "DTR and RTS are unused."
+        ],
+        "parts": [
+          {
+            "ref": "J5",
+            "symbol": "USBC",
+            "value": "USB-C 2.0",
+            "at": [
+              0,
+              0
+            ]
+          },
+          {
+            "ref": "R2",
+            "symbol": "R",
+            "value": "5.1k",
+            "lcsc": "C23186",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R3",
+            "symbol": "R",
+            "value": "5.1k",
+            "lcsc": "C23186",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "D3",
+            "symbol": "ESD",
+            "value": "PESD5V0S1UL",
+            "at": [
+              84,
+              18
+            ]
+          },
+          {
+            "ref": "D4",
+            "symbol": "ESD",
+            "value": "PESD5V0S1UL",
+            "at": [
+              96,
+              18
+            ]
+          },
+          {
+            "ref": "U3",
+            "symbol": "CP",
+            "value": "CP2102-GM",
+            "at": [
+              26,
+              2
+            ]
+          },
+          {
+            "ref": "R1",
+            "symbol": "R",
+            "value": "499R",
+            "lcsc": "C137714",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R4",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C25804",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "C9",
+            "symbol": "C",
+            "value": "4.7uF",
+            "lcsc": "C19666",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C10",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C11",
+            "symbol": "C",
+            "value": "1uF",
+            "lcsc": "C15849",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C12",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "U4",
+            "symbol": "ESP",
+            "value": "ESP32-WROOM-32E",
+            "at": [
+              66,
+              4
+            ]
+          },
+          {
+            "ref": "C13",
+            "symbol": "C",
+            "value": "10uF",
+            "lcsc": "C19702",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "C14",
+            "symbol": "C",
+            "value": "100nF",
+            "lcsc": "C14663",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "R5",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C25804",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "C15",
+            "symbol": "C",
+            "value": "1uF",
+            "lcsc": "C15849",
+            "footprint": "Capacitor_SMD:C_0603_1608Metric"
+          },
+          {
+            "ref": "SW3",
+            "symbol": "TACT",
+            "value": "RESET"
+          },
+          {
+            "ref": "R6",
+            "symbol": "R",
+            "value": "10k",
+            "lcsc": "C25804",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "SW4",
+            "symbol": "TACT",
+            "value": "BOOT"
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J5.A6": "USB_DP",
+              "J5.B6": "USB_DP",
+              "J5.A7": "USB_DN",
+              "J5.B7": "USB_DN",
+              "J5.A4B9": "USB_VBUS",
+              "J5.B4A9": "USB_VBUS"
+            }
+          },
+          {
+            "nc": [
+              "J5.A8",
+              "J5.B8"
+            ]
+          },
+          {
+            "chain": [
+              "J5.A5",
+              "R2",
+              "GND"
+            ],
+            "dir": "right"
+          },
+          {
+            "chain": [
+              "J5.B5",
+              "R3",
+              "GND"
+            ],
+            "dir": "left"
+          },
+          {
+            "bus": {
+              "pins": [
+                "J5.A1B12",
+                "J5.B1A12",
+                "J5.1",
+                "J5.2",
+                "J5.3",
+                "J5.4"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "attach": {
+              "D3.C": "USB_DP",
+              "D3.A": "GND",
+              "D4.C": "USB_DN",
+              "D4.A": "GND"
+            }
+          },
+          {
+            "attach": {
+              "U3.4": "USB_DP",
+              "U3.5": "USB_DN",
+              "U3.8": "USB_VBUS"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U3.3",
+                "U3.29"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "decouple": {
+              "pin": "U3.6",
+              "rail": "+3V3",
+              "caps": [
+                "C9",
+                "C10",
+                "C11",
+                "C12"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "wire": [
+              "U3.7",
+              "U3.6"
+            ],
+            "net": "+3V3"
+          },
+          {
+            "chain": [
+              "U3.9",
+              "R4",
+              "+3V3"
+            ],
+            "dir": "left"
+          },
+          {
+            "nc": [
+              "U3.1",
+              "U3.2",
+              "U3.10",
+              "U3.11",
+              "U3.12",
+              "U3.13",
+              "U3.14",
+              "U3.15",
+              "U3.16",
+              "U3.17",
+              "U3.18",
+              "U3.19",
+              "U3.20",
+              "U3.21",
+              "U3.22",
+              "U3.23",
+              "U3.24",
+              "U3.27",
+              "U3.28"
+            ]
+          },
+          {
+            "attach": {
+              "U3.26": "UART_RX"
+            }
+          },
+          {
+            "chain": [
+              "U3.25",
+              "R1",
+              "UART_TX"
+            ],
+            "dir": "right"
+          },
+          {
+            "decouple": {
+              "pin": "U4.2",
+              "rail": "+3V3",
+              "caps": [
+                "C13",
+                "C14"
+              ],
+              "side": "left"
+            }
+          },
+          {
+            "bus": {
+              "pins": [
+                "U4.1",
+                "U4.15",
+                "U4.38",
+                "U4.39"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "+3V3",
+              "R5",
+              "@EN",
+              "C15",
+              "GND"
+            ],
+            "at": [
+              52,
+              2
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U4.3",
+              "@EN"
+            ],
+            "net": "EN"
+          },
+          {
+            "chain": [
+              "@EN",
+              "SW3",
+              "GND"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "+3V3",
+              "R6",
+              "@GPIO0",
+              "SW4",
+              "GND"
+            ],
+            "at": [
+              58,
+              14
+            ],
+            "dir": "down"
+          },
+          {
+            "wire": [
+              "U4.25",
+              "@GPIO0"
+            ],
+            "net": "GPIO0"
+          },
+          {
+            "attach": {
+              "U4.10": "AIN1",
+              "U4.11": "AIN2",
+              "U4.12": "BIN1",
+              "U4.13": "BIN2",
+              "U4.8": "X_L",
+              "U4.9": "X_R",
+              "U4.33": "SDA",
+              "U4.36": "SCL",
+              "U4.34": "UART_RX",
+              "U4.35": "UART_TX"
+            }
+          },
+          {
+            "nc": [
+              "U4.4",
+              "U4.5",
+              "U4.6",
+              "U4.7",
+              "U4.14",
+              "U4.16",
+              "U4.17",
+              "U4.18",
+              "U4.19",
+              "U4.20",
+              "U4.21",
+              "U4.22",
+              "U4.23",
+              "U4.24",
+              "U4.26",
+              "U4.27",
+              "U4.28",
+              "U4.29",
+              "U4.30",
+              "U4.31",
+              "U4.32",
+              "U4.37"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "motor",
+        "title": "04. Dual Motor Control",
+        "color": "orange",
+        "notes": [
+          "J6 is an independent 5V motor supply. MOTOR_5V is isolated from all other positive rails.",
+          "F5 value TBD (not specified in the reference). SW2 maintained: closed = nSLEEP to GND (driver asleep); nFAULT unconnected."
+        ],
+        "parts": [
+          {
+            "ref": "J6",
+            "symbol": "TB",
+            "value": "5V MOTOR IN",
+            "at": [
+              0,
+              0
+            ]
+          },
+          {
+            "ref": "F5",
+            "symbol": "Fuse",
+            "value": "TBD"
+          },
+          {
+            "ref": "C16",
+            "symbol": "C_Polarized",
+            "value": "470uF 16V",
+            "lcsc": "C46550400"
+          },
+          {
+            "ref": "A1",
+            "symbol": "DRV",
+            "value": "Pololu 2130 DRV8833",
+            "at": [
+              26,
+              8
+            ]
+          },
+          {
+            "ref": "R7",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R8",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R9",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "R10",
+            "symbol": "R",
+            "value": "100R",
+            "lcsc": "C22775",
+            "footprint": "Resistor_SMD:R_0603_1608Metric"
+          },
+          {
+            "ref": "SW2",
+            "symbol": "SLIDE",
+            "value": "SLEEP SW",
+            "at": [
+              4,
+              22
+            ],
+            "in": "2",
+            "out": "1"
+          },
+          {
+            "ref": "M1",
+            "symbol": "MOT",
+            "value": "Left DC BO Motor",
+            "at": [
+              46,
+              6
+            ]
+          },
+          {
+            "ref": "M2",
+            "symbol": "MOT",
+            "value": "Right DC BO Motor",
+            "at": [
+              46,
+              14
+            ]
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "J6.2": "GND"
+            }
+          },
+          {
+            "chain": [
+              "J6.1",
+              "F5",
+              "@MOTOR_5V"
+            ],
+            "dir": "right"
+          },
+          {
+            "decouple": {
+              "pin": "A1.VIN",
+              "rail": "MOTOR_5V",
+              "caps": [
+                "C16"
+              ],
+              "side": "right"
+            }
+          },
+          {
+            "wire": [
+              "@MOTOR_5V",
+              "A1.VIN"
+            ],
+            "net": "MOTOR_5V"
+          },
+          {
+            "bus": {
+              "pins": [
+                "A1.2",
+                "A1.3"
+              ],
+              "net": "GND",
+              "dir": "down"
+            }
+          },
+          {
+            "chain": [
+              "A1.AIN1",
+              "R7",
+              "AIN1"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.AIN2",
+              "R8",
+              "AIN2"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.BIN1",
+              "R9",
+              "BIN1"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.BIN2",
+              "R10",
+              "BIN2"
+            ],
+            "dir": "left"
+          },
+          {
+            "chain": [
+              "A1.nSLEEP",
+              "SW2",
+              "GND"
+            ],
+            "dir": "left"
+          },
+          {
+            "nc": [
+              "A1.nFAULT",
+              "SW2.3"
+            ]
+          },
+          {
+            "wire": [
+              "A1.AOUT1",
+              "M1.1"
+            ],
+            "net": "AOUT1"
+          },
+          {
+            "wire": [
+              "A1.AOUT2",
+              "M1.2"
+            ],
+            "net": "AOUT2"
+          },
+          {
+            "wire": [
+              "A1.BOUT1",
+              "M2.1"
+            ],
+            "net": "BOUT1"
+          },
+          {
+            "wire": [
+              "A1.BOUT2",
+              "M2.2"
+            ],
+            "net": "BOUT2"
+          }
+        ]
+      },
+      {
+        "id": "obst",
+        "title": "05. Obstacle Detection",
+        "color": "teal",
+        "notes": [
+          "XSHUT is open-drain controlled: drive GPIO32/GPIO33 low to hold a sensor in reset, release (Hi-Z / input) to enable it. Do not drive XSHUT high.",
+          "Boot sequence: hold both sensors in reset, release the left sensor, assign address 0x30 over I2C, then release the right sensor (stays at default 0x29).",
+          "Carrier I2C pull-ups are used; VDD and GPIO1 are left unconnected."
+        ],
+        "parts": [
+          {
+            "ref": "A3",
+            "symbol": "VL",
+            "value": "VL53L0X Left (0x30)",
+            "at": [
+              2,
+              8
+            ]
+          },
+          {
+            "ref": "A4",
+            "symbol": "VL",
+            "value": "VL53L0X Right (0x29)",
+            "at": [
+              24,
+              8
+            ]
+          }
+        ],
+        "connect": [
+          {
+            "attach": {
+              "A3.VIN": "+3V3",
+              "A3.GND": "GND",
+              "A3.SDA": "SDA",
+              "A3.SCL": "SCL",
+              "A3.XSHUT": "X_L",
+              "A4.VIN": "+3V3",
+              "A4.GND": "GND",
+              "A4.SDA": "SDA",
+              "A4.SCL": "SCL",
+              "A4.XSHUT": "X_R"
+            }
+          },
+          {
+            "nc": [
+              "A3.GPIO1",
+              "A3.VDD",
+              "A4.GPIO1",
+              "A4.VDD"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "symbol_cache": {}
+}

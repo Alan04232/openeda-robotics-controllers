@@ -1,0 +1,132 @@
+** Drc report for robotic.kicad_pcb **
+** Created on 2026-12-28T10:54:54 **
+** Report includes: Errors, Warnings **
+
+** Found 31 DRC violations **
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2900 mm)
+    Rule: netclass 'power_high'; error
+    @(24.0000 mm, 61.3200 mm): Pad 2 [GND] of D3 on F.Cu
+    @(24.0000 mm, 60.6800 mm): Pad 1 [USB_DP] of D3 on F.Cu
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'power_high'; error
+    @(108.0000 mm, 80.4995 mm): PTH pad 5 [GND] of U1
+    @(108.0000 mm, 82.1995 mm): PTH pad 4 [+5V_LOGIC] of U1
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2200 mm)
+    Rule: netclass 'power_high'; error
+    @(52.0000 mm, 36.5000 mm): Pad 4 [USB_DP] of U3 on F.Cu
+    @(52.5000 mm, 36.5000 mm): Pad 3 [GND] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2002 mm)
+    Rule: netclass 'power_high'; error
+    @(19.4700 mm, 62.6300 mm): Pad A1B12 [GND] of J5 on F.Cu
+    @(19.4700 mm, 63.4300 mm): Pad A4B9 [USB_VBUS] of J5 on F.Cu
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2900 mm)
+    Rule: netclass 'power_high'; error
+    @(23.6800 mm, 70.0000 mm): Pad 2 [GND] of D4 on F.Cu
+    @(24.3200 mm, 70.0000 mm): Pad 1 [USB_DN] of D4 on F.Cu
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'power_high'; error
+    @(108.0000 mm, 82.1995 mm): PTH pad 4 [+5V_LOGIC] of U1
+    @(108.0000 mm, 83.8995 mm): PTH pad 3 [GND] of U1
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2200 mm)
+    Rule: netclass 'power_high'; error
+    @(52.5000 mm, 36.5000 mm): Pad 3 [GND] of U3 on F.Cu
+    @(53.0000 mm, 36.5000 mm): Pad 2 [unconnected-(U3-RI-Pad2)] of U3 on F.Cu
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'power_high'; error
+    @(19.4700 mm, 69.0300 mm): Pad B1A12 [GND] of J5 on F.Cu
+    @(19.4700 mm, 68.2300 mm): Pad B4A9 [USB_VBUS] of J5 on F.Cu
+[clearance]: Clearance violation (netclass 'power_high' clearance 0.3000 mm; actual 0.2000 mm)
+    Rule: netclass 'power_high'; error
+    @(108.0000 mm, 83.8995 mm): PTH pad 3 [GND] of U1
+    @(108.0000 mm, 85.5995 mm): PTH pad 2 [SW_5V] of U1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(75.5000 mm, 79.0000 mm): Footprint A1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(105.5409 mm, 32.2128 mm): Footprint F4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(92.0000 mm, 21.7000 mm): Footprint SW1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(115.5000 mm, 86.0000 mm): Footprint C3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(115.5000 mm, 53.0000 mm): Footprint C6
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(100.9750 mm, 73.0000 mm): Footprint F5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(115.7000 mm, 32.0000 mm): Footprint F2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(109.4712 mm, 32.9800 mm): Footprint F3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(93.0000 mm, 98.5000 mm): Footprint C1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(105.9619 mm, 92.5000 mm): Footprint C5
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(104.0000 mm, 105.0000 mm): Footprint A3
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(80.0000 mm, 105.0000 mm): Footprint A4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(112.5856 mm, 32.9988 mm): Footprint F1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(101.0000 mm, 98.5000 mm): Footprint C16
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(115.5000 mm, 81.0000 mm): Footprint D1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(115.5000 mm, 58.0000 mm): Footprint D2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(86.5000 mm, 89.5000 mm): Footprint M1
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(68.5000 mm, 94.5000 mm): Footprint M2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'ProtoFlow_Auto'
+    Local override; warning
+    @(98.6015 mm, 65.8595 mm): Footprint C8
+[lib_footprint_mismatch]: Footprint 'WQFN-28_L5.0-W5.0-P0.50-BL-EP3.2' does not match copy in library 'ProtoFlow_Parts'
+    Local override; warning
+    @(52.0000 mm, 39.0000 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'IND-SMD_L12.3-W12.3' does not match copy in library 'ProtoFlow_Parts'
+    Local override; warning
+    @(109.9000 mm, 71.7156 mm): Footprint L1
+[lib_footprint_mismatch]: Footprint 'IND-SMD_L12.3-W12.3' does not match copy in library 'ProtoFlow_Parts'
+    Local override; warning
+    @(103.0000 mm, 45.0018 mm): Footprint L2
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.0000 mm, 39.0000 mm): Pad 29 [GND] of U3 on F.Cu
+    @(52.5000 mm, 36.5000 mm): Pad 3 [GND] of U3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(52.5000 mm, 36.5000 mm): Pad 3 [GND] of U3 on F.Cu
+    @(48.0000 mm, 33.7750 mm): Track [GND] on F.Cu, length 2.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(24.6810 mm, 61.9260 mm): Track [USB_DP] on F.Cu, length 1.2120 mm
+    @(52.0000 mm, 36.5000 mm): Pad 4 [USB_DP] of U3 on F.Cu
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
